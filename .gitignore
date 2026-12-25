@@ -1,0 +1,28 @@
+# PostgreSQL data
+postgres/18/docker/
+postgres/data/
+
+# ClickHouse data
+clickhouse/data/
+
+# Airflow logs
+airflow/logs/
+logs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Datasets
+dataset/
+
+# IDE
+.idea/
+**/.idea/
